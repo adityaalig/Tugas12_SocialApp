@@ -3,6 +3,7 @@
     "name": "SocialApp",
     "slug": "SocialApp",
     "version": "1.0.0",
+    "scheme": "socialapp",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -15,10 +16,77 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.READ_CONTACTS",
+        "android.permission.WRITE_CONTACTS",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.POST_NOTIFICATIONS" 
+      ],
+      "package": "com.adityaaryobima.SocialApp",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSy_DUMMY_KEY_BIAR_GAK_CRASH_12345"
+        }
       }
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sharing",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Aplikasi ini membutuhkan akses kamera untuk fitur foto"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Aplikasi ini membutuhkan akses galeri untuk memilih foto"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Aplikasi ini membutuhkan lokasi"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#ffffff"
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Aplikasi ini membutuhkan akses kontak"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Aplikasi ini membutuhkan akses galeri",
+          "savePhotosPermission": "Aplikasi ini ingin menyimpan foto ke galeri"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "78ffcc26-bbc1-4b32-8fb6-da541555ac10"
+      }
     }
   }
 }
